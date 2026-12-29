@@ -1,15 +1,15 @@
-# Kalyseeds Wind Card for Home Assistant
+# JARVIS Wind Card for Home Assistant
 
 A German-language custom Lovelace card for current wind, gusts, wind direction and an hourly forecast, originally built for a personal Home Assistant dashboard.
 
 ## Installation
 
-1. Copy `kalyseeds-wind-card.js` to the Home Assistant configuration directory under `www/`.
-2. Add `/local/kalyseeds-wind-card.js` as a JavaScript module in Settings → Dashboards → Resources.
+1. Copy `jarvis-wind-card.js` to the Home Assistant configuration directory under `www/`.
+2. Add `/local/jarvis-wind-card.js` as a JavaScript module in Settings → Dashboards → Resources.
 3. Add a manual dashboard card using your own weather entity (hourly forecasts and wind attributes required):
 
 ```yaml
-type: custom:kalyseeds-wind-card
+type: custom:jarvis-wind-card
 entity: weather.home
 title: Wind & Böen
 hours: 12
@@ -32,3 +32,5 @@ Wind and gusts are displayed in km/h. The compass arrow shows **where the wind i
 ## Status
 
 The original card was created in December 2026 and used in a Home Assistant dashboard. The JavaScript from the original saved file passes `node --check`. No private entity IDs, locations, tokens or passwords are included. Actual compatibility with every weather integration or future HA release is not established.
+
+The repository and card type were renamed to JARVIS Wind Card. Existing Home Assistant installations keep their old local resource and type until migrated intentionally; to migrate, copy the new JS file, update the resource URL and change the custom card type as shown above.
